@@ -1,0 +1,2 @@
+# rishtech
+Minimalistic blog system
